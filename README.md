@@ -1,8 +1,10 @@
 # 🌊 GitHub Copilot Auto-Allower
 ## VS Code Allow & Continue Button Detector
-### Dark Liquid Glass Edition
 
-A premium Python automation tool that automatically detects and clicks "Allow" and "Continue" buttons in Visual Studio Code with a stunning **Dark Liquid Glass Design** user interface.
+<img width="366" height="245" alt="image" src="https://github.com/user-attachments/assets/69d40ffb-ed15-48b0-b28c-e071b4f0d3c6" />
+
+
+A premium Python automation tool that automatically detects and clicks "Allow" and "Continue" buttons in Visual Studio Code
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
@@ -19,18 +21,8 @@ A premium Python automation tool that automatically detects and clicks "Allow" a
 - **Template Matching** - Uses OpenCV for accurate button recognition
 - **Configurable Detection** - Adjustable sensitivity and detection intervals
 
-### 🎨 Dark Liquid Glass Design
-- **Modern Glass UI** - Stunning glassmorphism effects with transparency and depth
-- **Dark Theme** - Deep blacks with elegant glass panels for comfortable viewing
-- **Cyan Accents** (#00d4ff) - Beautiful accent colors for interactive elements
-- **Modern Typography** - Clean Segoe UI font family throughout
-- **Smooth Animations** - Hover effects and transitions on all interactive elements
-- **Live Status Indicators** - Color-coded status with real-time updates
-- **Custom Toggle Switches** - Premium toggle switches instead of standard checkboxes
-- **Modal Dialogs** - Consistent design across all popup windows
-
 ### 🚀 Deployment Options
-- **GUI Mode** - Full-featured desktop application with liquid glass interface
+- **GUI Mode** - Full-featured desktop application
 - **System Tray Mode** - Minimalist system tray application
 - **Silent Mode** - Runs completely hidden without any windows
 - **Auto-Start Support** - Optional Windows startup integration
@@ -69,7 +61,7 @@ A premium Python automation tool that automatically detects and clicks "Allow" a
 
 ### 🎨 GUI Mode (Recommended)
 
-Launch the application with the full Dark Liquid Glass UI:
+Launch the application with the full UI:
 
 **Using BAT file (simplest):**
 ```bash
@@ -310,8 +302,6 @@ For issues, questions, or suggestions:
 
 <div align="center">
 
-### Made with ❤️ and Dark Liquid Glass ✨
-
 **[⬆ Back to Top](#-github-copilot-auto-allower)**
 
 </div>
@@ -336,7 +326,6 @@ python allow_detector.py --no-gui
 
 Для остановки нажмите `Ctrl+C`.
 
-## 🎨 **Dark Liquid Glass Design Showcase**
 
 ### 🌊 **Дизайн-элементы:**
 - **Глубокий черный фон** (#0a0a0a) для максимального контраста
